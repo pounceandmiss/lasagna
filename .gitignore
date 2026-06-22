@@ -1,0 +1,24 @@
+# Compiled output / build artifacts
+/lib/
+/test/units/
+*.o
+*.ppu
+*.or
+*.a
+*.compiled
+*.res
+
+# Binaries
+/lasagna
+/lasagna.dbg
+/test/bridgetest
+
+# Vendored daemon (user supplies this; see README)
+/tackyd-json
+/tackyd-json.exe
+
+# Lazarus session / backups
+*.lps
+*.bak
+*~
+backup/
